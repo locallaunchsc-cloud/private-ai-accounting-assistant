@@ -1,0 +1,13 @@
+{
+  "name": "Document Upload Notification",
+  "nodes": [
+    {
+      "parameters": { "path": "accounting-upload", "httpMethod": "POST" },
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [240, 300]
+    }
+  ],
+  "connections": {}
+}

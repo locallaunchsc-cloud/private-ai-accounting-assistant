@@ -1,0 +1,15 @@
+{
+  "name": "private-ai-accounting-assistant",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm --workspace apps/web run dev",
+    "build": "npm --workspace apps/web run build",
+    "start": "npm --workspace apps/web run start",
+    "db:push": "npm --workspace apps/web run db:push",
+    "db:studio": "npm --workspace apps/web run db:studio"
+  },
+  "devDependencies": {
+    "typescript": "latest"
+  }
+}
